@@ -19,7 +19,12 @@ public class SquareGridLayout : IGridLayout
 
     public Vector3 CellToWorld(Vector2Int coordinates)
     {
-        throw new System.NotImplementedException();
+        float worldX = coordinates.x * _cellsSize + _cellsSize / 2f;
+        float worldZ = coordinates.y * _cellsSize + _cellsSize / 2f;
+
+        Vector3 cell()
+
+        return cell;
     }
 
     public Vector2Int WorldToCell(Vector3 worldPosition)
